@@ -1,0 +1,649 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+
+    <meta
+      name="description"
+      content="Compare Aureus Fitness memberships and choose the plan that matches your training goals."
+    />
+
+    <title>Memberships | Aureus Fitness</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+
+  <body>
+    <!-- Header -->
+    <header class="header" id="header">
+      <nav class="navbar container">
+        <a href="index.html" class="logo">
+          <span class="logo-mark">A</span>
+
+          <div class="logo-text">
+            <span>Aureus</span>
+            <small>Fitness</small>
+          </div>
+        </a>
+
+        <button
+          class="menu-toggle"
+          id="menu-toggle"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <ul class="nav-menu" id="nav-menu">
+          <li>
+            <a href="index.html" class="nav-link">Home</a>
+          </li>
+
+          <li>
+            <a href="about.html" class="nav-link">About</a>
+          </li>
+
+          <li>
+            <a href="classes.html" class="nav-link">Classes</a>
+          </li>
+
+          <li>
+            <a href="membership.html" class="nav-link">
+              Memberships
+            </a>
+          </li>
+
+          <li>
+            <a href="trainers.html" class="nav-link">Trainers</a>
+          </li>
+
+          <li>
+            <a href="booking.html" class="nav-link">Booking</a>
+          </li>
+
+          <li>
+            <a href="contact.html" class="nav-link">Contact</a>
+          </li>
+        </ul>
+
+        <a
+          href="#membership-options"
+          class="btn btn-small nav-button"
+        >
+          Join Now
+        </a>
+      </nav>
+    </header>
+
+    <main class="page-main">
+      <!-- Page Hero -->
+      <section class="page-hero">
+        <div class="container page-hero-content">
+          <div class="breadcrumbs">
+            <a href="index.html">Home</a>
+            <span>/</span>
+            <span>Memberships</span>
+          </div>
+
+          <p class="section-label">Premium Memberships</p>
+
+          <h1>
+            Invest in Your
+            <span>Best Self.</span>
+          </h1>
+
+          <p class="page-hero-description">
+            Choose the Aureus membership that gives you the access,
+            coaching, and support needed to reach your goals.
+          </p>
+        </div>
+      </section>
+
+      <!-- Membership Plans -->
+      <section
+        class="section membership-page-plans"
+        id="membership-options"
+      >
+        <div class="container">
+          <div class="section-heading centered">
+            <p class="section-label">Choose Your Membership</p>
+
+            <h2>Three Levels of Excellence</h2>
+
+            <p>
+              Every plan includes premium facilities, modern equipment,
+              and support from the Aureus Fitness team.
+            </p>
+          </div>
+
+          <div class="pricing-grid">
+            <!-- Essential -->
+            <article class="pricing-card">
+              <p class="membership-name">Essential</p>
+
+              <div class="price">
+                <span class="currency">$</span>
+                <strong>49</strong>
+                <span class="billing">/month</span>
+              </div>
+
+              <p class="pricing-description">
+                A complete foundation for building a consistent training
+                routine.
+              </p>
+
+              <ul>
+                <li>24/7 gym access</li>
+                <li>Strength and cardio equipment</li>
+                <li>Luxury locker room access</li>
+                <li>Initial fitness assessment</li>
+                <li>Member mobile access</li>
+                <li>One guest pass each month</li>
+              </ul>
+
+              <button
+                class="btn btn-outline membership-button"
+                type="button"
+                data-membership="Essential"
+              >
+                Select Essential
+              </button>
+            </article>
+
+            <!-- Prestige -->
+            <article class="pricing-card featured">
+              <div class="popular-badge">Most Popular</div>
+
+              <p class="membership-name">Prestige</p>
+
+              <div class="price">
+                <span class="currency">$</span>
+                <strong>89</strong>
+                <span class="billing">/month</span>
+              </div>
+
+              <p class="pricing-description">
+                The complete Aureus experience for members committed to
+                lasting results.
+              </p>
+
+              <ul>
+                <li>Everything in Essential</li>
+                <li>Unlimited group classes</li>
+                <li>Recovery lounge access</li>
+                <li>Monthly performance review</li>
+                <li>Priority class booking</li>
+                <li>Two guest passes each month</li>
+              </ul>
+
+              <button
+                class="btn btn-primary membership-button"
+                type="button"
+                data-membership="Prestige"
+              >
+                Select Prestige
+              </button>
+            </article>
+
+            <!-- Elite -->
+            <article class="pricing-card">
+              <p class="membership-name">Elite</p>
+
+              <div class="price">
+                <span class="currency">$</span>
+                <strong>159</strong>
+                <span class="billing">/month</span>
+              </div>
+
+              <p class="pricing-description">
+                Personalized coaching and premium services for peak
+                performance.
+              </p>
+
+              <ul>
+                <li>Everything in Prestige</li>
+                <li>Two private sessions monthly</li>
+                <li>Nutrition consultation</li>
+                <li>Personalized training plan</li>
+                <li>Exclusive member events</li>
+                <li>Unlimited guest passes</li>
+              </ul>
+
+              <button
+                class="btn btn-outline membership-button"
+                type="button"
+                data-membership="Elite"
+              >
+                Select Elite
+              </button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Membership Comparison -->
+      <section class="section membership-comparison-section">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="section-label">Compare Plans</p>
+              <h2>Find the Right Membership</h2>
+            </div>
+
+            <p>
+              Compare access, coaching, classes, and premium benefits
+              before choosing your plan.
+            </p>
+          </div>
+
+          <div class="comparison-table-wrapper">
+            <table class="comparison-table">
+              <thead>
+                <tr>
+                  <th>Membership Benefit</th>
+                  <th>Essential</th>
+                  <th>Prestige</th>
+                  <th>Elite</th>
+                </tr>
+              </thead>
+
+              <tbody>
+                <tr>
+                  <td>24/7 Gym Access</td>
+                  <td>✓</td>
+                  <td>✓</td>
+                  <td>✓</td>
+                </tr>
+
+                <tr>
+                  <td>Fitness Assessment</td>
+                  <td>✓</td>
+                  <td>✓</td>
+                  <td>✓</td>
+                </tr>
+
+                <tr>
+                  <td>Unlimited Group Classes</td>
+                  <td>—</td>
+                  <td>✓</td>
+                  <td>✓</td>
+                </tr>
+
+                <tr>
+                  <td>Recovery Lounge</td>
+                  <td>—</td>
+                  <td>✓</td>
+                  <td>✓</td>
+                </tr>
+
+                <tr>
+                  <td>Performance Reviews</td>
+                  <td>—</td>
+                  <td>Monthly</td>
+                  <td>Monthly</td>
+                </tr>
+
+                <tr>
+                  <td>Private Training Sessions</td>
+                  <td>—</td>
+                  <td>—</td>
+                  <td>2 per month</td>
+                </tr>
+
+                <tr>
+                  <td>Nutrition Consultation</td>
+                  <td>—</td>
+                  <td>—</td>
+                  <td>✓</td>
+                </tr>
+
+                <tr>
+                  <td>Priority Booking</td>
+                  <td>—</td>
+                  <td>✓</td>
+                  <td>✓</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- Membership Benefits -->
+      <section class="section membership-benefits-section">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="section-label">Every Membership Includes</p>
+              <h2>The Aureus Experience</h2>
+            </div>
+
+            <p>
+              No matter which membership you choose, you receive a
+              professional, clean, and supportive training environment.
+            </p>
+          </div>
+
+          <div class="membership-benefits-grid">
+            <article class="membership-benefit-card">
+              <span>01</span>
+              <h3>Premium Equipment</h3>
+              <p>
+                Train with modern strength, cardio, and functional fitness
+                equipment.
+              </p>
+            </article>
+
+            <article class="membership-benefit-card">
+              <span>02</span>
+              <h3>Expert Support</h3>
+              <p>
+                Receive guidance from experienced coaches and fitness
+                professionals.
+              </p>
+            </article>
+
+            <article class="membership-benefit-card">
+              <span>03</span>
+              <h3>Luxury Facilities</h3>
+              <p>
+                Enjoy spacious training areas, modern locker rooms, and
+                premium amenities.
+              </p>
+            </article>
+
+            <article class="membership-benefit-card">
+              <span>04</span>
+              <h3>Member Community</h3>
+              <p>
+                Train in a focused and encouraging environment built around
+                progress.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Frequently Asked Questions -->
+      <section class="section membership-faq-section">
+        <div class="container membership-faq-layout">
+          <div class="membership-faq-heading">
+            <p class="section-label">Membership Questions</p>
+
+            <h2>
+              Frequently Asked
+              <span>Questions.</span>
+            </h2>
+
+            <p>
+              Learn more about memberships, billing, cancellations, and
+              access.
+            </p>
+
+            <a href="contact.html" class="text-link">
+              Contact Our Team
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+
+          <div class="faq-list">
+            <details class="faq-item">
+              <summary>
+                Is there a membership enrollment fee?
+              </summary>
+
+              <p>
+                A one-time enrollment fee may apply depending on the
+                membership and current promotion. Our team will explain all
+                costs before you complete enrollment.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                Can I change my membership later?
+              </summary>
+
+              <p>
+                Yes. Members may request an upgrade or downgrade by
+                contacting the membership team.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                Are group classes included?
+              </summary>
+
+              <p>
+                Unlimited group classes are included with Prestige and
+                Elite memberships. Essential members may purchase individual
+                class passes.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                Can I cancel my membership?
+              </summary>
+
+              <p>
+                Membership cancellation terms depend on your agreement.
+                Review your membership contract or contact our team for
+                assistance.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                Can I tour the gym before joining?
+              </summary>
+
+              <p>
+                Yes. Visit the Booking page to request a complimentary
+                facility tour.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- Call to Action -->
+      <section class="cta">
+        <div class="cta-overlay"></div>
+
+        <div class="container cta-content">
+          <p class="section-label">Begin Your Membership</p>
+
+          <h2>Your Strongest Self Starts Here.</h2>
+
+          <p>
+            Choose your plan and take the first step toward a stronger,
+            healthier, and more confident future.
+          </p>
+
+          <a href="#membership-options" class="btn btn-primary">
+            Choose Your Plan
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer-layout">
+        <a href="index.html" class="logo">
+          <span class="logo-mark">A</span>
+
+          <div class="logo-text">
+            <span>Aureus</span>
+            <small>Fitness</small>
+          </div>
+        </a>
+
+        <p>
+          Premium fitness, personalized coaching, and an elevated training
+          experience.
+        </p>
+
+        <div class="footer-links">
+          <a href="about.html">About</a>
+          <a href="classes.html">Classes</a>
+          <a href="membership.html">Memberships</a>
+          <a href="trainers.html">Trainers</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <p>
+          &copy; <span id="current-year"></span> Aureus Fitness. All rights
+          reserved.
+        </p>
+
+        <div>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Membership Modal -->
+    <div class="modal" id="membership-modal" aria-hidden="true">
+      <div class="modal-overlay" data-close-modal></div>
+
+      <div
+        class="modal-content"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="membership-modal-title"
+      >
+        <button
+          class="modal-close"
+          type="button"
+          aria-label="Close membership form"
+          data-close-modal
+        >
+          &times;
+        </button>
+
+        <p class="section-label">Membership Application</p>
+
+        <h2 id="membership-modal-title">
+          Join Aureus Fitness
+        </h2>
+
+        <p id="selected-membership">
+          Complete the form and our team will contact you.
+        </p>
+
+        <form id="membership-form">
+          <div class="form-group">
+            <label for="member-name">Full Name</label>
+
+            <input
+              type="text"
+              id="member-name"
+              name="memberName"
+              autocomplete="name"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="member-email">Email Address</label>
+
+            <input
+              type="email"
+              id="member-email"
+              name="memberEmail"
+              autocomplete="email"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="member-phone">Phone Number</label>
+
+            <input
+              type="tel"
+              id="member-phone"
+              name="memberPhone"
+              autocomplete="tel"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="preferred-contact">
+              Preferred Contact Method
+            </label>
+
+            <select
+              id="preferred-contact"
+              name="preferredContact"
+              required
+            >
+              <option value="">Choose a contact method</option>
+              <option value="email">Email</option>
+              <option value="phone">Phone call</option>
+              <option value="text">Text message</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="member-goals">Fitness Goals</label>
+
+            <textarea
+              id="member-goals"
+              name="memberGoals"
+              rows="4"
+              placeholder="Tell us what you would like to accomplish..."
+            ></textarea>
+          </div>
+
+          <button
+            class="btn btn-primary form-button"
+            type="submit"
+          >
+            Submit Application
+          </button>
+
+          <p
+            class="form-status"
+            id="membership-status"
+            role="status"
+            aria-live="polite"
+          ></p>
+        </form>
+      </div>
+    </div>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>

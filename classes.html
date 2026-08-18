@@ -1,0 +1,742 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+
+    <meta
+      name="description"
+      content="Browse the weekly Aureus Fitness class schedule and reserve strength, conditioning, mobility, and recovery classes."
+    />
+
+    <title>Classes | Aureus Fitness</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+
+  <body>
+    <!-- Header -->
+    <header class="header" id="header">
+      <nav class="navbar container">
+        <a href="index.html" class="logo">
+          <span class="logo-mark">A</span>
+
+          <div class="logo-text">
+            <span>Aureus</span>
+            <small>Fitness</small>
+          </div>
+        </a>
+
+        <button
+          class="menu-toggle"
+          id="menu-toggle"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <ul class="nav-menu" id="nav-menu">
+          <li>
+            <a href="index.html" class="nav-link">Home</a>
+          </li>
+
+          <li>
+            <a href="about.html" class="nav-link">About</a>
+          </li>
+
+          <li>
+            <a href="classes.html" class="nav-link">Classes</a>
+          </li>
+
+          <li>
+            <a href="membership.html" class="nav-link">
+              Memberships
+            </a>
+          </li>
+
+          <li>
+            <a href="trainers.html" class="nav-link">
+              Trainers
+            </a>
+          </li>
+
+          <li>
+            <a href="booking.html" class="nav-link">
+              Booking
+            </a>
+          </li>
+
+          <li>
+            <a href="contact.html" class="nav-link">
+              Contact
+            </a>
+          </li>
+        </ul>
+
+        <a
+          href="membership.html"
+          class="btn btn-small nav-button"
+        >
+          Join Now
+        </a>
+      </nav>
+    </header>
+
+    <main class="page-main">
+      <!-- Page Hero -->
+      <section class="page-hero">
+        <div class="container page-hero-content">
+          <div class="breadcrumbs">
+            <a href="index.html">Home</a>
+            <span>/</span>
+            <span>Classes</span>
+          </div>
+
+          <p class="section-label">Elite Group Training</p>
+
+          <h1>
+            Find Your Next
+            <span>Challenge.</span>
+          </h1>
+
+          <p class="page-hero-description">
+            Browse our weekly schedule and reserve a place in strength,
+            conditioning, mobility, and recovery classes.
+          </p>
+        </div>
+      </section>
+
+      <!-- Class Categories -->
+      <section class="section class-categories">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="section-label">Training Experiences</p>
+              <h2>Classes Designed for Every Goal</h2>
+            </div>
+
+            <p>
+              Each Aureus class combines expert coaching, purposeful movement,
+              and an atmosphere designed to keep you progressing.
+            </p>
+          </div>
+
+          <div class="class-category-grid">
+            <article class="class-category-card">
+              <span class="class-category-number">01</span>
+              <p>Build Power</p>
+              <h3>Strength</h3>
+
+              <p class="class-category-description">
+                Progressive resistance training focused on technique,
+                confidence, and total-body strength.
+              </p>
+            </article>
+
+            <article class="class-category-card">
+              <span class="class-category-number">02</span>
+              <p>Improve Endurance</p>
+              <h3>Conditioning</h3>
+
+              <p class="class-category-description">
+                High-energy training that improves cardiovascular fitness,
+                speed, stamina, and athletic performance.
+              </p>
+            </article>
+
+            <article class="class-category-card">
+              <span class="class-category-number">03</span>
+              <p>Move Better</p>
+              <h3>Mobility</h3>
+
+              <p class="class-category-description">
+                Guided movement sessions designed to improve flexibility,
+                control, balance, and range of motion.
+              </p>
+            </article>
+
+            <article class="class-category-card">
+              <span class="class-category-number">04</span>
+              <p>Restore Performance</p>
+              <h3>Recovery</h3>
+
+              <p class="class-category-description">
+                Lower-intensity sessions focused on reducing soreness,
+                restoring movement, and preparing for your next workout.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Weekly Schedule -->
+      <section class="section schedule" id="schedule">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="section-label">Weekly Schedule</p>
+              <h2>Reserve Your Next Class</h2>
+            </div>
+
+            <p>
+              Filter the schedule by day and select Reserve to begin your
+              class reservation.
+            </p>
+          </div>
+
+          <div
+            class="schedule-filters"
+            aria-label="Filter classes by day"
+          >
+            <button
+              class="schedule-filter active"
+              type="button"
+              data-day="all"
+            >
+              All Classes
+            </button>
+
+            <button
+              class="schedule-filter"
+              type="button"
+              data-day="monday"
+            >
+              Monday
+            </button>
+
+            <button
+              class="schedule-filter"
+              type="button"
+              data-day="tuesday"
+            >
+              Tuesday
+            </button>
+
+            <button
+              class="schedule-filter"
+              type="button"
+              data-day="wednesday"
+            >
+              Wednesday
+            </button>
+
+            <button
+              class="schedule-filter"
+              type="button"
+              data-day="thursday"
+            >
+              Thursday
+            </button>
+
+            <button
+              class="schedule-filter"
+              type="button"
+              data-day="friday"
+            >
+              Friday
+            </button>
+
+            <button
+              class="schedule-filter"
+              type="button"
+              data-day="saturday"
+            >
+              Saturday
+            </button>
+          </div>
+
+          <div class="schedule-list">
+            <!-- Monday Class 1 -->
+            <article
+              class="class-card"
+              data-day="monday"
+              data-class="Aureus Strength"
+              data-time="Monday at 6:00 AM"
+              data-coach="Marcus Reed"
+            >
+              <div class="class-time">
+                <span>Monday</span>
+                <strong>6:00 AM</strong>
+              </div>
+
+              <div class="class-information">
+                <p>Strength Training</p>
+                <h3>Aureus Strength</h3>
+                <span>With Marcus Reed · 60 minutes</span>
+              </div>
+
+              <div class="class-availability">
+                <span>8 spots remaining</span>
+
+                <button
+                  class="btn btn-outline book-class-button"
+                  type="button"
+                >
+                  Reserve
+                </button>
+              </div>
+            </article>
+
+            <!-- Monday Class 2 -->
+            <article
+              class="class-card"
+              data-day="monday"
+              data-class="Performance Conditioning"
+              data-time="Monday at 5:30 PM"
+              data-coach="Sophia Bennett"
+            >
+              <div class="class-time">
+                <span>Monday</span>
+                <strong>5:30 PM</strong>
+              </div>
+
+              <div class="class-information">
+                <p>Conditioning</p>
+                <h3>Performance Conditioning</h3>
+                <span>With Sophia Bennett · 45 minutes</span>
+              </div>
+
+              <div class="class-availability">
+                <span>5 spots remaining</span>
+
+                <button
+                  class="btn btn-outline book-class-button"
+                  type="button"
+                >
+                  Reserve
+                </button>
+              </div>
+            </article>
+
+            <!-- Tuesday -->
+            <article
+              class="class-card"
+              data-day="tuesday"
+              data-class="Mobility Flow"
+              data-time="Tuesday at 7:00 AM"
+              data-coach="Elena Cruz"
+            >
+              <div class="class-time">
+                <span>Tuesday</span>
+                <strong>7:00 AM</strong>
+              </div>
+
+              <div class="class-information">
+                <p>Mobility</p>
+                <h3>Mobility Flow</h3>
+                <span>With Elena Cruz · 50 minutes</span>
+              </div>
+
+              <div class="class-availability">
+                <span>10 spots remaining</span>
+
+                <button
+                  class="btn btn-outline book-class-button"
+                  type="button"
+                >
+                  Reserve
+                </button>
+              </div>
+            </article>
+
+            <!-- Wednesday -->
+            <article
+              class="class-card"
+              data-day="wednesday"
+              data-class="Elite HIIT"
+              data-time="Wednesday at 6:00 PM"
+              data-coach="Sophia Bennett"
+            >
+              <div class="class-time">
+                <span>Wednesday</span>
+                <strong>6:00 PM</strong>
+              </div>
+
+              <div class="class-information">
+                <p>High Intensity</p>
+                <h3>Elite HIIT</h3>
+                <span>With Sophia Bennett · 45 minutes</span>
+              </div>
+
+              <div class="class-availability">
+                <span>3 spots remaining</span>
+
+                <button
+                  class="btn btn-outline book-class-button"
+                  type="button"
+                >
+                  Reserve
+                </button>
+              </div>
+            </article>
+
+            <!-- Thursday -->
+            <article
+              class="class-card"
+              data-day="thursday"
+              data-class="Power Circuit"
+              data-time="Thursday at 12:00 PM"
+              data-coach="Marcus Reed"
+            >
+              <div class="class-time">
+                <span>Thursday</span>
+                <strong>12:00 PM</strong>
+              </div>
+
+              <div class="class-information">
+                <p>Full Body</p>
+                <h3>Power Circuit</h3>
+                <span>With Marcus Reed · 55 minutes</span>
+              </div>
+
+              <div class="class-availability">
+                <span>7 spots remaining</span>
+
+                <button
+                  class="btn btn-outline book-class-button"
+                  type="button"
+                >
+                  Reserve
+                </button>
+              </div>
+            </article>
+
+            <!-- Friday -->
+            <article
+              class="class-card"
+              data-day="friday"
+              data-class="Recovery Reset"
+              data-time="Friday at 5:00 PM"
+              data-coach="Elena Cruz"
+            >
+              <div class="class-time">
+                <span>Friday</span>
+                <strong>5:00 PM</strong>
+              </div>
+
+              <div class="class-information">
+                <p>Recovery</p>
+                <h3>Recovery Reset</h3>
+                <span>With Elena Cruz · 50 minutes</span>
+              </div>
+
+              <div class="class-availability">
+                <span>12 spots remaining</span>
+
+                <button
+                  class="btn btn-outline book-class-button"
+                  type="button"
+                >
+                  Reserve
+                </button>
+              </div>
+            </article>
+
+            <!-- Saturday -->
+            <article
+              class="class-card"
+              data-day="saturday"
+              data-class="Weekend Warrior"
+              data-time="Saturday at 9:00 AM"
+              data-coach="Marcus Reed"
+            >
+              <div class="class-time">
+                <span>Saturday</span>
+                <strong>9:00 AM</strong>
+              </div>
+
+              <div class="class-information">
+                <p>Strength & Conditioning</p>
+                <h3>Weekend Warrior</h3>
+                <span>With Marcus Reed · 60 minutes</span>
+              </div>
+
+              <div class="class-availability">
+                <span>6 spots remaining</span>
+
+                <button
+                  class="btn btn-outline book-class-button"
+                  type="button"
+                >
+                  Reserve
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <p
+            class="no-classes-message"
+            id="no-classes-message"
+          >
+            No classes are currently scheduled for this day.
+          </p>
+        </div>
+      </section>
+
+      <!-- Class Information -->
+      <section class="section class-information-section">
+        <div class="container class-information-layout">
+          <div>
+            <p class="section-label">Before Your Class</p>
+
+            <h2>
+              Prepare for an
+              <span>Exceptional Session.</span>
+            </h2>
+          </div>
+
+          <div class="class-guidelines">
+            <article>
+              <span>01</span>
+
+              <div>
+                <h3>Arrive Early</h3>
+                <p>
+                  Arrive at least ten minutes before your scheduled class to
+                  check in and prepare.
+                </p>
+              </div>
+            </article>
+
+            <article>
+              <span>02</span>
+
+              <div>
+                <h3>Bring Water</h3>
+                <p>
+                  Stay hydrated before, during, and after your training
+                  session.
+                </p>
+              </div>
+            </article>
+
+            <article>
+              <span>03</span>
+
+              <div>
+                <h3>Tell Your Coach</h3>
+                <p>
+                  Inform your coach about injuries, limitations, or any
+                  movement concerns.
+                </p>
+              </div>
+            </article>
+
+            <article>
+              <span>04</span>
+
+              <div>
+                <h3>Reserve in Advance</h3>
+                <p>
+                  Class sizes are limited so every member receives proper
+                  coaching and attention.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Call to Action -->
+      <section class="cta">
+        <div class="cta-overlay"></div>
+
+        <div class="container cta-content">
+          <p class="section-label">Train With Aureus</p>
+
+          <h2>Find the Class That Moves You.</h2>
+
+          <p>
+            Join a supportive community and train with coaches committed to
+            helping you improve.
+          </p>
+
+          <a href="membership.html" class="btn btn-primary">
+            View Memberships
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer-layout">
+        <a href="index.html" class="logo">
+          <span class="logo-mark">A</span>
+
+          <div class="logo-text">
+            <span>Aureus</span>
+            <small>Fitness</small>
+          </div>
+        </a>
+
+        <p>
+          Premium fitness, personalized coaching, and an elevated training
+          experience.
+        </p>
+
+        <div class="footer-links">
+          <a href="about.html">About</a>
+          <a href="classes.html">Classes</a>
+          <a href="membership.html">Memberships</a>
+          <a href="trainers.html">Trainers</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <p>
+          &copy; <span id="current-year"></span> Aureus Fitness. All rights
+          reserved.
+        </p>
+
+        <div>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Class Booking Modal -->
+    <div class="modal" id="booking-modal" aria-hidden="true">
+      <div class="modal-overlay" data-close-booking></div>
+
+      <div
+        class="modal-content"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="booking-modal-title"
+      >
+        <button
+          class="modal-close"
+          type="button"
+          aria-label="Close class booking form"
+          data-close-booking
+        >
+          &times;
+        </button>
+
+        <p class="section-label">Class Reservation</p>
+
+        <h2 id="booking-modal-title">Reserve Your Spot</h2>
+
+        <div class="booking-selection">
+          <span id="booking-class-name">Selected class</span>
+          <p id="booking-class-details">Class time and trainer</p>
+        </div>
+
+        <form id="booking-form">
+          <input
+            type="hidden"
+            id="booking-class-input"
+            name="className"
+          />
+
+          <input
+            type="hidden"
+            id="booking-time-input"
+            name="classTime"
+          />
+
+          <input
+            type="hidden"
+            id="booking-coach-input"
+            name="coachName"
+          />
+
+          <div class="form-group">
+            <label for="booking-name">Full Name</label>
+
+            <input
+              type="text"
+              id="booking-name"
+              name="bookingName"
+              autocomplete="name"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="booking-email">Email Address</label>
+
+            <input
+              type="email"
+              id="booking-email"
+              name="bookingEmail"
+              autocomplete="email"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="booking-phone">Phone Number</label>
+
+            <input
+              type="tel"
+              id="booking-phone"
+              name="bookingPhone"
+              autocomplete="tel"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="booking-membership">Membership</label>
+
+            <select
+              id="booking-membership"
+              name="membership"
+              required
+            >
+              <option value="">Choose your membership</option>
+              <option value="essential">Essential</option>
+              <option value="prestige">Prestige</option>
+              <option value="elite">Elite</option>
+              <option value="guest">Guest pass</option>
+            </select>
+          </div>
+
+          <button
+            class="btn btn-primary form-button"
+            type="submit"
+          >
+            Confirm Reservation
+          </button>
+
+          <p
+            class="form-status"
+            id="booking-status"
+            role="status"
+            aria-live="polite"
+          ></p>
+        </form>
+      </div>
+    </div>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>

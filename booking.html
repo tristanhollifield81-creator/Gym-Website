@@ -1,0 +1,667 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+
+    <meta
+      name="description"
+      content="Schedule a gym tour, personal training consultation, fitness assessment, or recovery appointment at Aureus Fitness."
+    />
+
+    <title>Book an Appointment | Aureus Fitness</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+
+  <body>
+    <!-- Header -->
+    <header class="header" id="header">
+      <nav class="navbar container">
+        <a href="index.html" class="logo">
+          <span class="logo-mark">A</span>
+
+          <div class="logo-text">
+            <span>Aureus</span>
+            <small>Fitness</small>
+          </div>
+        </a>
+
+        <button
+          class="menu-toggle"
+          id="menu-toggle"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <ul class="nav-menu" id="nav-menu">
+          <li>
+            <a href="index.html" class="nav-link">Home</a>
+          </li>
+
+          <li>
+            <a href="about.html" class="nav-link">About</a>
+          </li>
+
+          <li>
+            <a href="classes.html" class="nav-link">Classes</a>
+          </li>
+
+          <li>
+            <a href="membership.html" class="nav-link">
+              Memberships
+            </a>
+          </li>
+
+          <li>
+            <a href="trainers.html" class="nav-link">
+              Trainers
+            </a>
+          </li>
+
+          <li>
+            <a href="booking.html" class="nav-link">
+              Booking
+            </a>
+          </li>
+
+          <li>
+            <a href="contact.html" class="nav-link">
+              Contact
+            </a>
+          </li>
+        </ul>
+
+        <a
+          href="membership.html"
+          class="btn btn-small nav-button"
+        >
+          Join Now
+        </a>
+      </nav>
+    </header>
+
+    <main class="page-main">
+      <!-- Page Hero -->
+      <section class="page-hero">
+        <div class="container page-hero-content">
+          <div class="breadcrumbs">
+            <a href="index.html">Home</a>
+            <span>/</span>
+            <span>Booking</span>
+          </div>
+
+          <p class="section-label">Schedule Your Visit</p>
+
+          <h1>
+            Take the Next
+            <span>Step.</span>
+          </h1>
+
+          <p class="page-hero-description">
+            Book a consultation, facility tour, fitness assessment, or
+            personalized session with the Aureus Fitness team.
+          </p>
+        </div>
+      </section>
+
+      <!-- Booking Form Section -->
+      <section class="section booking-page-section">
+        <div class="container booking-page-layout">
+          <!-- Booking Information -->
+          <div class="booking-page-content">
+            <p class="section-label">Book an Appointment</p>
+
+            <h2>
+              Your Fitness Experience
+              <span>Starts Here.</span>
+            </h2>
+
+            <p>
+              Complete the form and choose the service, trainer, date, and time
+              that work best for you.
+            </p>
+
+            <div class="booking-benefits">
+              <article>
+                <span>01</span>
+
+                <div>
+                  <h3>Choose Your Service</h3>
+
+                  <p>
+                    Select a gym tour, personal-training consultation,
+                    assessment, or recovery appointment.
+                  </p>
+                </div>
+              </article>
+
+              <article>
+                <span>02</span>
+
+                <div>
+                  <h3>Select a Coach</h3>
+
+                  <p>
+                    Choose your preferred trainer or allow our team to match
+                    you with the right professional.
+                  </p>
+                </div>
+              </article>
+
+              <article>
+                <span>03</span>
+
+                <div>
+                  <h3>Request Your Time</h3>
+
+                  <p>
+                    Select your preferred date and appointment time. Our team
+                    will confirm availability.
+                  </p>
+                </div>
+              </article>
+            </div>
+
+            <div class="booking-contact-card">
+              <p>Need help scheduling?</p>
+
+              <a href="tel:+15551234567">
+                (555) 123-4567
+              </a>
+
+              <span>
+                Monday–Friday, 6:00 AM–9:00 PM
+              </span>
+            </div>
+          </div>
+
+          <!-- Booking Form -->
+          <form
+            class="booking-page-form"
+            id="appointment-form"
+          >
+            <div class="booking-form-heading">
+              <p class="section-label">Appointment Request</p>
+              <h2>Reserve Your Time</h2>
+
+              <p>
+                Fields marked with an asterisk are required.
+              </p>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="appointment-first-name">
+                  First Name *
+                </label>
+
+                <input
+                  type="text"
+                  id="appointment-first-name"
+                  name="firstName"
+                  autocomplete="given-name"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="appointment-last-name">
+                  Last Name *
+                </label>
+
+                <input
+                  type="text"
+                  id="appointment-last-name"
+                  name="lastName"
+                  autocomplete="family-name"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="appointment-email">
+                  Email Address *
+                </label>
+
+                <input
+                  type="email"
+                  id="appointment-email"
+                  name="email"
+                  autocomplete="email"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="appointment-phone">
+                  Phone Number *
+                </label>
+
+                <input
+                  type="tel"
+                  id="appointment-phone"
+                  name="phone"
+                  autocomplete="tel"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="appointment-service">
+                Service *
+              </label>
+
+              <select
+                id="appointment-service"
+                name="service"
+                required
+              >
+                <option value="">
+                  Choose a service
+                </option>
+
+                <option value="gym-tour">
+                  Complimentary Gym Tour
+                </option>
+
+                <option value="training-consultation">
+                  Personal-Training Consultation
+                </option>
+
+                <option value="fitness-assessment">
+                  Fitness Assessment
+                </option>
+
+                <option value="private-training">
+                  Private Training Session
+                </option>
+
+                <option value="recovery-session">
+                  Recovery and Mobility Session
+                </option>
+
+                <option value="membership-consultation">
+                  Membership Consultation
+                </option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="appointment-trainer">
+                Preferred Trainer
+              </label>
+
+              <select
+                id="appointment-trainer"
+                name="trainer"
+              >
+                <option value="">
+                  No preference
+                </option>
+
+                <option value="Marcus Reed">
+                  Marcus Reed — Strength & Conditioning
+                </option>
+
+                <option value="Sophia Bennett">
+                  Sophia Bennett — Functional Fitness
+                </option>
+
+                <option value="Elena Cruz">
+                  Elena Cruz — Mobility & Wellness
+                </option>
+              </select>
+
+              <p
+                class="field-message"
+                id="trainer-selection-message"
+              ></p>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="appointment-date">
+                  Preferred Date *
+                </label>
+
+                <input
+                  type="date"
+                  id="appointment-date"
+                  name="date"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="appointment-time">
+                  Preferred Time *
+                </label>
+
+                <select
+                  id="appointment-time"
+                  name="time"
+                  required
+                >
+                  <option value="">
+                    Choose a time
+                  </option>
+
+                  <option value="6:00 AM">6:00 AM</option>
+                  <option value="7:00 AM">7:00 AM</option>
+                  <option value="8:00 AM">8:00 AM</option>
+                  <option value="9:00 AM">9:00 AM</option>
+                  <option value="10:00 AM">10:00 AM</option>
+                  <option value="11:00 AM">11:00 AM</option>
+                  <option value="12:00 PM">12:00 PM</option>
+                  <option value="1:00 PM">1:00 PM</option>
+                  <option value="2:00 PM">2:00 PM</option>
+                  <option value="3:00 PM">3:00 PM</option>
+                  <option value="4:00 PM">4:00 PM</option>
+                  <option value="5:00 PM">5:00 PM</option>
+                  <option value="6:00 PM">6:00 PM</option>
+                  <option value="7:00 PM">7:00 PM</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="appointment-membership">
+                Current Membership Status
+              </label>
+
+              <select
+                id="appointment-membership"
+                name="membershipStatus"
+              >
+                <option value="not-member">
+                  I am not currently a member
+                </option>
+
+                <option value="essential">
+                  Essential Member
+                </option>
+
+                <option value="prestige">
+                  Prestige Member
+                </option>
+
+                <option value="elite">
+                  Elite Member
+                </option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="appointment-goals">
+                Fitness Goals or Appointment Notes
+              </label>
+
+              <textarea
+                id="appointment-goals"
+                name="goals"
+                rows="5"
+                placeholder="Tell us about your goals, experience, injuries, or anything else our team should know..."
+              ></textarea>
+            </div>
+
+            <div class="booking-consent">
+              <input
+                type="checkbox"
+                id="appointment-consent"
+                name="consent"
+                required
+              />
+
+              <label for="appointment-consent">
+                I agree to be contacted by Aureus Fitness regarding this
+                appointment request.
+              </label>
+            </div>
+
+            <button
+              class="btn btn-primary form-button"
+              type="submit"
+            >
+              Request Appointment
+            </button>
+
+            <p
+              class="form-status"
+              id="appointment-status"
+              role="status"
+              aria-live="polite"
+            ></p>
+          </form>
+        </div>
+      </section>
+
+      <!-- Appointment Options -->
+      <section class="section appointment-options-section">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="section-label">Available Appointments</p>
+
+              <h2>Choose the Right Starting Point</h2>
+            </div>
+
+            <p>
+              Our team can help you select the best service based on your
+              goals, experience, and membership status.
+            </p>
+          </div>
+
+          <div class="appointment-options-grid">
+            <article class="appointment-option-card">
+              <span>01</span>
+              <p>30 Minutes</p>
+              <h3>Gym Tour</h3>
+
+              <p class="appointment-option-description">
+                Explore the facility, review membership options, and meet the
+                Aureus team.
+              </p>
+
+              <button
+                class="text-link appointment-service-button"
+                type="button"
+                data-service="gym-tour"
+              >
+                Select Gym Tour
+                <span aria-hidden="true">→</span>
+              </button>
+            </article>
+
+            <article class="appointment-option-card">
+              <span>02</span>
+              <p>45 Minutes</p>
+              <h3>Training Consultation</h3>
+
+              <p class="appointment-option-description">
+                Discuss your goals, training experience, schedule, and
+                preferred coaching style.
+              </p>
+
+              <button
+                class="text-link appointment-service-button"
+                type="button"
+                data-service="training-consultation"
+              >
+                Select Consultation
+                <span aria-hidden="true">→</span>
+              </button>
+            </article>
+
+            <article class="appointment-option-card">
+              <span>03</span>
+              <p>60 Minutes</p>
+              <h3>Fitness Assessment</h3>
+
+              <p class="appointment-option-description">
+                Establish your starting point through movement, strength, and
+                fitness testing.
+              </p>
+
+              <button
+                class="text-link appointment-service-button"
+                type="button"
+                data-service="fitness-assessment"
+              >
+                Select Assessment
+                <span aria-hidden="true">→</span>
+              </button>
+            </article>
+
+            <article class="appointment-option-card">
+              <span>04</span>
+              <p>50 Minutes</p>
+              <h3>Recovery Session</h3>
+
+              <p class="appointment-option-description">
+                Improve mobility, reduce soreness, and support your overall
+                training recovery.
+              </p>
+
+              <button
+                class="text-link appointment-service-button"
+                type="button"
+                data-service="recovery-session"
+              >
+                Select Recovery
+                <span aria-hidden="true">→</span>
+              </button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- What Happens Next -->
+      <section class="section booking-process-section">
+        <div class="container">
+          <div class="section-heading centered">
+            <p class="section-label">What Happens Next</p>
+
+            <h2>A Simple Booking Process</h2>
+
+            <p>
+              Your requested appointment is reviewed by our team before it is
+              officially confirmed.
+            </p>
+          </div>
+
+          <div class="booking-process-grid">
+            <article>
+              <span>01</span>
+              <h3>Submit Your Request</h3>
+
+              <p>
+                Complete the booking form with your preferred service, date,
+                and time.
+              </p>
+            </article>
+
+            <article>
+              <span>02</span>
+              <h3>Availability Review</h3>
+
+              <p>
+                Our staff reviews trainer and facility availability for your
+                selected time.
+              </p>
+            </article>
+
+            <article>
+              <span>03</span>
+              <h3>Receive Confirmation</h3>
+
+              <p>
+                We contact you by email or phone to confirm or adjust the
+                appointment.
+              </p>
+            </article>
+
+            <article>
+              <span>04</span>
+              <h3>Visit Aureus</h3>
+
+              <p>
+                Arrive ten minutes early and meet your membership specialist
+                or coach.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer-layout">
+        <a href="index.html" class="logo">
+          <span class="logo-mark">A</span>
+
+          <div class="logo-text">
+            <span>Aureus</span>
+            <small>Fitness</small>
+          </div>
+        </a>
+
+        <p>
+          Premium fitness, personalized coaching, and an elevated training
+          experience.
+        </p>
+
+        <div class="footer-links">
+          <a href="about.html">About</a>
+          <a href="classes.html">Classes</a>
+          <a href="membership.html">Memberships</a>
+          <a href="trainers.html">Trainers</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <p>
+          &copy; <span id="current-year"></span> Aureus Fitness. All rights
+          reserved.
+        </p>
+
+        <div>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
